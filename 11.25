@@ -1,0 +1,7 @@
+echo "# til-2025-11-14-1-.md" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/CornFlakes902/til-2025-11-14-1-.md.git
+git push -u origin main
